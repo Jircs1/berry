@@ -5171,7 +5171,7 @@ __metadata:
     chalk: "npm:^3.0.0"
     clipanion: "npm:^4.0.0-rc.2"
     esbuild: "npm:esbuild-wasm@^0.15.15"
-    semver: "npm:^7.1.2"
+    semver: "npm:^7.8.6"
     tslib: "npm:^2.4.0"
     typescript: "npm:5.5.0-beta"
   bin:
@@ -5217,7 +5217,7 @@ __metadata:
     "@yarnpkg/shell": "workspace:^"
     ci-info: "npm:^3.2.0"
     clipanion: "npm:^4.0.0-rc.2"
-    semver: "npm:^7.1.2"
+    semver: "npm:^7.8.6"
     tslib: "npm:^2.4.0"
     typanion: "npm:^3.14.0"
   peerDependencies:
@@ -5269,7 +5269,7 @@ __metadata:
     rollup: "npm:^2.59.0"
     rollup-plugin-esbuild: "npm:^3.0.2"
     rollup-plugin-terser: "npm:^7.0.2"
-    semver: "npm:^7.1.2"
+    semver: "npm:^7.8.6"
     strip-ansi: "npm:^6.0.0"
     tar: "npm:^6.0.5"
     tinylogic: "npm:^2.0.0"
@@ -5381,7 +5381,7 @@ __metadata:
     react-window: "npm:^1.8.9"
     resolve: "npm:1.22.2"
     resolve.exports: "npm:^2.0.2"
-    semver: "npm:^7.1.2"
+    semver: "npm:^7.8.6"
     three: "npm:^0.145.0"
     tslib: "npm:^2.4.0"
     typedoc: "npm:^0.25.7"
@@ -5490,7 +5490,7 @@ __metadata:
     jest: "npm:^29.2.1"
     micromatch: "npm:^4.0.2"
     pirates: "npm:^4.0.5"
-    semver: "npm:^7.1.2"
+    semver: "npm:^7.8.6"
     tslib: "npm:^2.4.0"
     typescript: "npm:5.5.0-beta"
   dependenciesMeta:
@@ -5540,7 +5540,7 @@ __metadata:
     "@yarnpkg/plugin-npm": "workspace:^"
     "@yarnpkg/plugin-patch": "workspace:^"
     resolve: "npm:^1.17.0"
-    semver: "npm:^7.1.2"
+    semver: "npm:^7.8.6"
   peerDependencies:
     "@yarnpkg/core": "workspace:^"
     "@yarnpkg/plugin-patch": "workspace:^"
@@ -5599,7 +5599,7 @@ __metadata:
     enquirer: "npm:^2.3.6"
     lodash: "npm:^4.17.15"
     micromatch: "npm:^4.0.2"
-    semver: "npm:^7.1.2"
+    semver: "npm:^7.8.6"
     tslib: "npm:^2.4.0"
     typanion: "npm:^3.14.0"
   peerDependencies:
@@ -5647,7 +5647,7 @@ __metadata:
     clipanion: "npm:^4.0.0-rc.2"
     git-url-parse: "npm:^13.1.0"
     lodash: "npm:^4.17.15"
-    semver: "npm:^7.1.2"
+    semver: "npm:^7.8.6"
     tslib: "npm:^2.4.0"
   peerDependencies:
     "@yarnpkg/core": "workspace:^"
@@ -5712,7 +5712,7 @@ __metadata:
     ink: "npm:^3.0.8"
     ink-text-input: "npm:^4.0.1"
     react: "npm:^16.13.1"
-    semver: "npm:^7.1.2"
+    semver: "npm:^7.8.6"
     tslib: "npm:^2.4.0"
   peerDependencies:
     "@yarnpkg/cli": "workspace:^"
@@ -5769,7 +5769,7 @@ __metadata:
     clipanion: "npm:^4.0.0-rc.2"
     enquirer: "npm:^2.3.6"
     micromatch: "npm:^4.0.2"
-    semver: "npm:^7.1.2"
+    semver: "npm:^7.8.6"
     tslib: "npm:^2.4.0"
     typanion: "npm:^3.14.0"
   peerDependencies:
@@ -5792,7 +5792,7 @@ __metadata:
     "@yarnpkg/plugin-pack": "workspace:^"
     enquirer: "npm:^2.3.6"
     lodash: "npm:^4.17.15"
-    semver: "npm:^7.1.2"
+    semver: "npm:^7.8.6"
     ssri: "npm:^6.0.1"
     tslib: "npm:^2.4.0"
   peerDependencies:
@@ -5903,7 +5903,7 @@ __metadata:
     "@yarnpkg/plugin-essentials": "workspace:^"
     "@yarnpkg/plugin-pack": "workspace:^"
     algoliasearch: "npm:^4.2.0"
-    semver: "npm:^7.1.2"
+    semver: "npm:^7.8.6"
     tslib: "npm:^2.4.0"
   peerDependencies:
     "@yarnpkg/cli": "workspace:^"
@@ -5930,7 +5930,7 @@ __metadata:
     ink: "npm:^3.0.8"
     lodash: "npm:^4.17.15"
     react: "npm:^16.13.1"
-    semver: "npm:^7.1.2"
+    semver: "npm:^7.8.6"
     tslib: "npm:^2.4.0"
   peerDependencies:
     "@yarnpkg/cli": "workspace:^"
@@ -5976,7 +5976,7 @@ __metadata:
     esbuild: "npm:esbuild-wasm@^0.15.15"
     rollup: "npm:^2.59.0"
     rollup-plugin-esbuild: "npm:^3.0.2"
-    semver: "npm:^7.1.2"
+    semver: "npm:^7.8.6"
     tslib: "npm:^2.4.0"
   languageName: unknown
   linkType: soft
@@ -17997,6 +17997,15 @@ pem@dexus/pem:
   languageName: node
   linkType: hard
 
+"semver@npm:^7.8.6":
+  version: 7.8.6
+  resolution: "semver@npm:7.8.6"
+  bin:
+    semver: bin/semver.js
+  checksum: 10/76fd62a781a9c58464e4d4b1b9c99c404063d8133fff8a0753e66b1bd826bfb720d843664e7ab1268c0fb7134d04df9f3b8788eb2f1000c509648e0eeac03921
+  languageName: node
+  linkType: hard
+
 "send@npm:0.18.0":
   version: 0.18.0
   resolution: "send@npm:0.18.0"
@@ -20168,7 +20177,7 @@ pem@dexus/pem:
     rollup: "npm:^2.59.0"
     rollup-plugin-esbuild: "npm:^3.0.2"
     rollup-plugin-terser: "npm:^7.0.2"
-    semver: "npm:^7.1.2"
+    semver: "npm:^7.8.6"
     tslib: "npm:^2.4.0"
     vsce: "npm:^2.9.2"
   languageName: unknown
