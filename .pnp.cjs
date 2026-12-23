@@ -4525,7 +4525,7 @@ const RAW_RUNTIME_STATE =
           ["@types/react", "npm:18.2.54"],\
           ["@types/react-dom", null],\
           ["commander", "npm:5.1.0"],\
-          ["joi", "npm:17.12.1"],\
+          ["joi", "npm:17.13.9"],\
           ["react", "npm:18.2.0"],\
           ["react-dom", "virtual:efae73f2e9aa11493dde5182b5b7f0894b5c101cb3c916b74523dc0bde92d8579259d43c7f83a5363dbd8939dc3d1e6c45c5965b9191878533d9a2c19b046d70#npm:18.2.0"],\
           ["react-helmet-async", "virtual:fd6141091aca99f3175443c8011d3237c7495f2eee578814d7b850c0f2fc7409275c5a8a743335964f258886aa962205ac0dd6c14723c6efb9075e068c1e20e0#npm:1.3.0"],\
@@ -4660,7 +4660,7 @@ const RAW_RUNTIME_STATE =
           ["@docusaurus/logger", "npm:3.2.1"],\
           ["@docusaurus/utils", "virtual:cc6c5450e647af501d04c552542964d76bd538642f619f86da4872f2b26b4c2304982ab4a573d4945672120af32b8976af37488c6ed18f423d2a0f6dab9bbbdb#npm:3.2.1"],\
           ["@docusaurus/utils-common", "virtual:cc6c5450e647af501d04c552542964d76bd538642f619f86da4872f2b26b4c2304982ab4a573d4945672120af32b8976af37488c6ed18f423d2a0f6dab9bbbdb#npm:3.2.1"],\
-          ["joi", "npm:17.12.1"],\
+          ["joi", "npm:17.13.9"],\
           ["js-yaml", "npm:4.1.0"],\
           ["tslib", "npm:2.6.2"]\
         ],\
@@ -26735,10 +26735,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["joi", [\
-      ["npm:17.12.1", {\
-        "packageLocation": "./.yarn/cache/joi-npm-17.12.1-025a6cdac4-6c48ed73e0.zip/node_modules/joi/",\
+      ["npm:17.13.9", {\
+        "packageLocation": "./.yarn/cache/joi-npm-17.13.9-0c60e283b0-879e966404.zip/node_modules/joi/",\
         "packageDependencies": [\
-          ["joi", "npm:17.12.1"],\
+          ["joi", "npm:17.13.9"],\
           ["@hapi/hoek", "npm:9.3.0"],\
           ["@hapi/topo", "npm:5.1.0"],\
           ["@sideway/address", "npm:4.1.5"],\
