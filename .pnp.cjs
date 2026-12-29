@@ -28973,10 +28973,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["node-forge", [\
-      ["npm:1.3.1", {\
-        "packageLocation": "./.yarn/cache/node-forge-npm-1.3.1-f31fd566cc-05bab68686.zip/node_modules/node-forge/",\
+      ["npm:1.6.0", {\
+        "packageLocation": "./.yarn/cache/node-forge-npm-1.6.0-468e2b47cb-4d4c7f7841.zip/node_modules/node-forge/",\
         "packageDependencies": [\
-          ["node-forge", "npm:1.3.1"]\
+          ["node-forge", "npm:1.6.0"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -33000,7 +33000,7 @@ const RAW_RUNTIME_STATE =
         "packageDependencies": [\
           ["selfsigned", "npm:2.4.1"],\
           ["@types/node-forge", "npm:1.3.11"],\
-          ["node-forge", "npm:1.3.1"]\
+          ["node-forge", "npm:1.6.0"]\
         ],\
         "linkType": "HARD"\
       }]\
